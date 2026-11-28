@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمد سالم | مطور مواقع وتطبيقات ويب وأنظمة ERP ومتاجر إلكترونية</title>
+  <meta name="description" content="البورتفوليو الرسمي للمطور محمد سالم - تطوير المواقع الإلكترونية، المتاجر، تطبيقات الويب التقدمية PWA، وأنظمة الإدارة والمبيعات ERP & POS." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-grid-pattern text-slate-100 antialiased">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <a href="#about" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-amber-500 bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center font-black text-slate-950 text-sm shrink-0">
+          <img src="assets/profile.jpg" alt="محمد سالم" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.parentElement.textContent='MS';" />
+        </div>
+        <div>
+          <span data-i18n="brandName" class="block font-black text-base text-white leading-tight">محمد سالم</span>
+          <span data-i18n="brandTag" class="block text-[11px] text-amber-400 font-bold">مطور برمجيات وأنظمة أعمال</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-slate-300">
+        <a href="#about" data-i18n="navAbout" class="hover:text-amber-400 transition">نبذة عني</a>
+        <a href="#services" data-i18n="navServices" class="hover:text-amber-400 transition">الخدمات</a>
+        <a href="#projects" data-i18n="navProjects" class="hover:text-amber-400 transition">الأعمال</a>
+        <a href="#contact" data-i18n="navContact" class="hover:text-amber-400 transition">تواصل معي</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button onclick="toggleLanguage()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs sm:text-sm font-extrabold text-amber-300 transition flex items-center gap-1.5">
+          <span>🌐</span>
+          <span data-i18n="langBtn">English</span>
+        </button>
+        <a href="https://wa.me/201100181646" target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold shadow-lg shadow-emerald-600/20 transition flex items-center gap-1.5">
+          <span>💬</span>
+          <span data-i18n="whatsappDirectLabel" class="hidden sm:inline">واتساب مباشر</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / About Section -->
+  <section id="about" class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.12),transparent_45%),radial-gradient(circle_at_bottom_left,rgba(16,185,129,0.08),transparent_45%)] pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-start">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-extrabold">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span data-i18n="heroBadge">متاح لتنفيذ المشاريع والأنظمة التجارية</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight">
+            <span data-i18n="heroTitlePrefix">أحوّل فكرتك أو نشاطك التجاري إلى</span>
+            <span data-i18n="heroTitleHighlight" class="block text-transparent bg-clip-text bg-gradient-to-l from-amber-400 to-orange-500 mt-1">نظام رقمي متكامل</span>
+          </h1>
+
+          <div class="space-y-1.5">
+            <h2 data-i18n="heroName" class="text-xl sm:text-2xl font-extrabold text-slate-100">محمد سالم</h2>
+            <p data-i18n="heroRole" class="text-sm sm:text-base font-bold text-amber-400">مطور مواقع وتطبيقات ويب وأنظمة ERP ومتاجر إلكترونية</p>
+          </div>
+
+          <p data-i18n="heroDesc" class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            أساعد أصحاب المطاعم والمحلات والشركات ورواد الأعمال على إطلاق متاجر إلكترونية احترافية، تطبيقات ويب تقدمية (PWA)، وأنظمة إدارة ومبيعات (ERP & POS) مربوطة بالسحابة وتعمل بكفاءة على جميع الأجهزة.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="https://wa.me/201100181646" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-gradient-to-l from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black text-sm sm:text-base shadow-xl shadow-amber-500/20 transition flex items-center justify-center gap-2">
+              <span>🚀</span>
+              <span data-i18n="ctaPrimary">اطلب مشروعك الآن عبر واتساب</span>
+            </a>
+            <a href="#projects"
+               class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm sm:text-base border border-slate-700 transition text-center">
+              <span data-i18n="ctaSecondary">استعرض أعمالي</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2 text-xs font-bold">
+            <a href="https://wa.me/201100181646" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-900/90 hover:border-emerald-500/50 border border-slate-800 text-emerald-400 transition flex items-center gap-1.5">
+              <span>📱</span> <span>+20 110 018 1646</span>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100069693376084" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-900/90 hover:border-sky-500/50 border border-slate-800 text-sky-400 transition flex items-center gap-1.5">
+              <span>📘</span> <span data-i18n="facebookLabel">فيسبوك</span>
+            </a>
+            <a href="https://github.com/salem438" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-900/90 hover:border-amber-500/50 border border-slate-800 text-slate-300 transition flex items-center gap-1.5">
+              <span>💻</span> <span data-i18n="githubLabel">GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Photo & Stats Card -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-3xl p-2 bg-gradient-to-br from-amber-400 via-orange-500 to-slate-800 profile-glow shadow-2xl">
+            <div class="w-full h-full rounded-2xl bg-slate-900 overflow-hidden flex items-center justify-center">
+              <img src="assets/profile.jpg" alt="محمد سالم" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+              <div class="hidden text-center p-4">
+                <span class="block text-5xl font-black text-amber-400">MS</span>
+                <span class="block text-xs text-slate-400 mt-2">Mohamed Salem</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5 w-full max-w-sm mt-6 text-center">
+            <div class="p-3 rounded-2xl bg-slate-900/95 border border-slate-800">
+              <strong class="block text-xl font-black text-amber-400">+5</strong>
+              <span data-i18n="statProjects" class="text-[11px] text-slate-400 font-bold">مشاريع منشورة</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-900/95 border border-slate-800">
+              <strong class="block text-xl font-black text-emerald-400">ERP / PWA</strong>
+              <span data-i18n="statSystems" class="text-[11px] text-slate-400 font-bold">أنظمة وتطبيقات</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-slate-900/95 border border-slate-800">
+              <strong class="block text-xl font-black text-sky-400">100%</strong>
+              <span data-i18n="statSupport" class="text-[11px] text-slate-400 font-bold">دعم وتطوير مستمر</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 border-t border-slate-800/80 bg-slate-950/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 data-i18n="servicesTitle" class="text-2xl sm:text-4xl font-black text-white">الخدمات والحلول البرمجية</h2>
+        <p data-i18n="servicesSub" class="text-sm sm:text-base text-slate-400">حلول عملية مصممة خصيصًا لتسريع عملك وزيادة مبيعاتك وإدارة نشاطك بدقة</p>
+      </div>
+
+      <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Projects Section -->
+  <section id="projects" class="py-16 border-t border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <h2 data-i18n="projectsTitle" class="text-2xl sm:text-4xl font-black text-white">معرض الأعمال والمشاريع</h2>
+        <p data-i18n="projectsSub" class="text-sm sm:text-base text-slate-400">نماذج حية من المواقع والتطبيقات والأنظمة التي تم تطويرها ونشرها</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <button onclick="setProjectFilter('all')" data-filter="all" data-i18n="filterAll" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 transition">الكل</button>
+        <button onclick="setProjectFilter('website')" data-filter="website" data-i18n="filterWebsite" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600 transition">مواقع ومتاجر</button>
+        <button onclick="setProjectFilter('app')" data-filter="app" data-i18n="filterApp" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600 transition">تطبيقات PWA</button>
+        <button onclick="setProjectFilter('erp')" data-filter="erp" data-i18n="filterErp" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600 transition">أنظمة ERP</button>
+        <button onclick="setProjectFilter('platform')" data-filter="platform" data-i18n="filterPlatform" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-600 transition">منصات</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="py-14 border-t border-slate-800/80 bg-slate-950/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8 text-center">
+      <div class="max-w-2xl mx-auto space-y-2">
+        <h2 data-i18n="skillsTitle" class="text-2xl sm:text-3xl font-black text-white">التقنيات والأدوات المستخدمة</h2>
+        <p data-i18n="skillsSub" class="text-sm text-slate-400">أحدث تقنيات الويب والسحابة لضمان السرعة والاستقرار وسهولة التطوير</p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-extrabold">
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-amber-300">HTML5 & CSS3</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-sky-300">Tailwind CSS</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-yellow-300">JavaScript (ES6+)</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-emerald-300">Progressive Web Apps (PWA)</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-orange-300">Firebase Firestore & Auth</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-purple-300">ERP & POS Systems</span>
+        <span class="px-4 py-2.5 rounded-2xl bg-slate-900 border border-slate-800 text-slate-200">Git & GitHub Pages</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Contact Section -->
+  <section id="contact" class="py-16 border-t border-slate-800/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="rounded-3xl bg-slate-900/95 border border-slate-800 p-6 sm:p-10 shadow-2xl space-y-6">
+        <div class="text-center space-y-2">
+          <h2 data-i18n="contactTitle" class="text-2xl sm:text-3xl font-black text-white">ابدأ مشروعك الآن</h2>
+          <p data-i18n="contactSub" class="text-sm sm:text-base text-slate-400">أرسل تفاصيل فكرتك أو النظام الذي تحتاجه وسأتواصل معك فورًا لمناقشة التنفيذ</p>
+        </div>
+
+        <form onsubmit="submitDirectContactForm(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label data-i18n="formNameLabel" class="block text-xs font-bold text-slate-300 mb-1.5">الاسم الكريم</label>
+              <input id="contact-name" type="text" required placeholder="اكتب اسمك هنا"
+                     class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500" />
+            </div>
+            <div>
+              <label data-i18n="formServiceLabel" class="block text-xs font-bold text-slate-300 mb-1.5">نوع المشروع المطلوب</label>
+              <select id="contact-service"
+                      class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500">
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label data-i18n="formDetailsLabel" class="block text-xs font-bold text-slate-300 mb-1.5">تفاصيل المشروع</label>
+            <textarea id="contact-details" rows="4" required placeholder="اشرح باختصار فكرة المشروع أو المميزات التي تحتاجها..."
+                      class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-500"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm sm:text-base shadow-xl shadow-emerald-600/20 transition flex items-center justify-center gap-2">
+            <span>💬</span>
+            <span data-i18n="formSubmitBtn">إرسال الطلب مباشرة عبر واتساب</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-slate-800/80 bg-slate-950 text-center space-y-3">
+    <div class="flex items-center justify-center gap-4 text-sm font-bold">
+      <a href="https://wa.me/201100181646" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">WhatsApp</a>
+      <span class="text-slate-700">•</span>
+      <a href="https://www.facebook.com/profile.php?id=100069693376084" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Facebook</a>
+      <span class="text-slate-700">•</span>
+      <a href="https://github.com/salem438" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">GitHub</a>
+    </div>
+    <p data-i18n="footerCopy" class="text-xs text-slate-400">جميع الحقوق محفوظة © 2026 — تصميم وتطوير محمد سالم</p>
+  </footer>
+
+  <!-- Project Request Modal -->
+  <div id="request-modal" onclick="if(event.target===this) closeProjectRequestModal()" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-md bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <div>
+          <h3 data-i18n="modalTitle" class="font-black text-lg text-white">طلب تنفيذ مشروع مشابه</h3>
+          <p class="text-xs text-amber-400 font-bold mt-0.5">
+            <span data-i18n="modalSubPrefix">بخصوص مشروع:</span>
+            <span id="modal-project-name"></span>
+          </p>
+        </div>
+        <button onclick="closeProjectRequestModal()" class="w-8 h-8 rounded-xl bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <form onsubmit="submitModalWhatsApp(event)" class="space-y-3">
+        <input type="hidden" id="modal-project-id" />
+        <input id="modal-client-name" type="text" required placeholder="اكتب اسمك هنا"
+               class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" />
+        <input id="modal-client-phone" type="tel" placeholder="رقم هاتفك للتواصل (اختياري)"
+               class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500" />
+        <textarea id="modal-client-notes" rows="3" placeholder="أضف أي تعديلات أو متطلبات خاصة بنشاطك..."
+                  class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500"></textarea>
+        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2">
+          <span>💬</span>
+          <span data-i18n="modalSendBtn">إرسال الطلب على واتساب الآن</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
